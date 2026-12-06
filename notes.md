@@ -1,0 +1,73 @@
+# MY LIFE IS GOOD! 5-th December 2026
+
+While I was sitting in the kitchen staring to the nested plants, one bird (idk the name) landed to the top of the plant and then flied away. Then suddenly, ONE IDEA came to my mind!
+
+
+# THE IDEA: (the one:)
+# "In Uzbekistan, which parcels of land, if restored, would most improve connectivity for species and would that advice have been correct in the past?"
+
+
+I live in Uzbekistan Tashkent and sometimes Namangan. In my country, based on internet results, there are around 27 000 recorded species. Big numbers, isn't it?
+
+Now let's Classify these species based on living conditions:
+
+DESERTS: heat-adapted species like gazelles, sand cats, desert monitors and saxaul trees.
+
+MOUNTAINS: cold, high-altitude adapted species such as snow leopards, Tian Shan brown bears, golden eagles and juniper trees.
+
+RIVER VALLEYS: riverside species like Bukhara deer, wild boars, pheasants and moisture-loving poplars.
+
+WETLAND&LAKES: Freshwater species such as catfish, carp, pelicans and cranes. 
+
+
+---------------------------------------------------------------------------------------------------------
+
+Now Thanks to Claude I found the **GBIF** (Global Biodiversity Information Facility) which provides biodiversity data for free and accessible for anyone!
+
+
+HERE YOU CAN SEE HOW IT WORKS:
+
+   iNaturalist   ─┐
+   eBird   ───────┤
+   Museums   ─────┼──→  GBIF  ──→  USER (website, API, downloads)
+   Universities   ┤
+Research projects ┘
+
+
+---------------------------------------------------------------------------------------------------------
+# "(06.12.2026)"
+
+Before analysing the Dataset from GBIF, I wanted to predict how many WILDLIFE RECORDS does GBIF hold for UZBEKISTAN? 
+
+Well..., I think it is probably 200 000 wildlife records! (Just intuition)
+
+
+Now Let's Check my Intuition!!!!!!!!!
+
+
+Based on the filter, there are **269 524** records of all life (plants, fungi, animals) which is pretty close to my prediction!
+
+Also I was interested using different filters like :
+
+1) + HAS COORDINATES = 209 273            ("&hasCoordinate=true"  added)
+2) + NO GEOSPATIAL ISSUES = 207 062       ("&hasCoordinate=true&hasGeospatialIssue=false"  added)
+3) ONLY ANIMALS = 131 858                 ("&kingdomKey=1"  added)
+4) ONLY BIRDS = 97 601                    ("&classKey=212"  added)
+5) ONLY MAMMALS = 883                     ("&classKey=359"  added)
+
+
+
+# MY RESULTS
+**Group**	           **Count**	                     **(%) of 131,858 animals**
+Birds               (classKey=212)	                        97,601	(74.0%)
+Mammals             (classKey=359)	                        883	    (0.67%)
+Other animals       (insects, fish, reptiles, etc.)	        33,374	(25.3%)
+
+
+
+("https://api.gbif.org/v1/occurrence/search?country=UZ&limit=0")
+("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&limit=0") #1
+("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0") #2
+("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&kingdomKey=1") #3
+("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&classKey=212") #4
+("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&classKey=359") #5
