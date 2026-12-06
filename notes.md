@@ -7,7 +7,10 @@ While I was sitting in the kitchen staring to the nested plants, one bird (idk t
 # "In Uzbekistan, which parcels of land, if restored, would most improve connectivity for species and would that advice have been correct in the past?"
 
 
-I live in Uzbekistan Tashkent and sometimes Namangan. In my country, based on internet results, there are around 27 000 recorded species. Big numbers, isn't it?
+I live in Uzbekistan Tashkent and sometimes Namangan. In my country, based on internet results, there are more than 15 000 recorded species. Big numbers, isn't it?
+(source:"https://www.wwfcentralasia.org/en/what_we_do/uzbekistan/")
+
+
 
 Now let's Classify these species based on living conditions:
 
