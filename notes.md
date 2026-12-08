@@ -61,10 +61,10 @@ Also I was interested using different filters like :
 
 
 # MY RESULTS
-**Group**	           **Count**	                     **(%) of 131,858 animals**
-Birds               (classKey=212)	                        97,601	(74.0%)
+**Group**	           **Count**	                     **(%) of 131 858 animals**
+Birds               (classKey=212)	                        97 601	(74.0%)
 Mammals             (classKey=359)	                        883	    (0.67%)
-Other animals       (insects, fish, reptiles, etc.)	        33,374	(25.3%)
+Other animals       (insects, fish, reptiles, etc.)	        33 374	(25.3%)
 
 
 
@@ -74,3 +74,38 @@ Other animals       (insects, fish, reptiles, etc.)	        33,374	(25.3%)
 ("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&kingdomKey=1") #3
 ("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&classKey=212") #4
 ("https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&limit=0&classKey=359") #5
+
+
+
+---------------------------------------------------------------------------------------------------------
+# "(08.12.2026)"
+So you can see that **Birds** account for the largest proportion of Animals which is approximately 74%.
+
+If The Birds are most common species that are recorded, then what kind of birds are the most frequent?
+
+More formally: "Among bird records in Uzbekistan, which 5 species have the most records?"
+
+![alt text](TOP5_UZB_BIRDS_GBIF.png)  you can see here!
+
+TOP 1 : Acridotheres tristis (myna) (4452)
+TOP 2 : Pica pica (magpie) (2986)
+TOP 3 : Columba livia J. F. Gmelin, 1789    (rock dove) (2563)
+TOP 4 : Galerida cristata   (crested lark) (2296)
+TOP 5 : Hirundo rustica Linnaeus, 1758   (barn swallow) (2134)
+
+
+What share do these top 5 make up together? ->  ((4452+2986+2563+2296+2128)/97601)*100  ~  14.77%
+
+Additionally, all of these birds live commonly around people, which is logical, isn't it?
+
+(source : "https://api.gbif.org/v1/occurrence/search?country=UZ&hasCoordinate=true&hasGeospatialIssue=false&classKey=212&limit=0&facet=speciesKey&facetLimit=5")
+
+(source : "https://www.gbif.org/species/KEY" type key to find the species)
+
+
+------------------------------------------------------------
+Now, Let's push our boundry!
+
+Let's look for TOP 50 Birds:
+
+
